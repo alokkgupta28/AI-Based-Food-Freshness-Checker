@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+*.h5
+dataset/
+uploads/
+backend/uploads/
+ai-food-quality-checker.zip
+frontend/dist/
+frontend/node_modules/
